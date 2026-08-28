@@ -1,0 +1,6 @@
+invoice_id,customer,amount,due
+INV-1001,Acme Corporation,1250,2026-08-25
+INV-1002,Beta Traders,500,2026-08-20
+INV-1003,Beta Traders,430.50,2026-08-20
+INV-1004,Global Industries,875,2026-08-28
+INV-1005,Acme Corporation,900,2026-08-30
